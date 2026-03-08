@@ -1,0 +1,129 @@
+body{
+margin:0;
+font-family:Segoe UI;
+background:#eef2f7;
+}
+
+.navbar{
+position:fixed;
+top:0;
+left:0;
+right:0;
+background:#1e293b;
+color:white;
+padding:20px 40px;
+display:flex;
+justify-content:space-between;
+z-index:1000;
+}
+
+.dashboard{
+width:900px;
+margin:auto;
+text-align:center;
+margin-top:120px;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:25px;
+margin-bottom:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 12px rgba(0,0,0,0.15);
+width:180px;
+}
+
+.card:nth-child(1){
+border-top:5px solid #3b82f6;
+}
+
+.card:nth-child(2){
+border-top:5px solid #ef4444;
+}
+
+.card:nth-child(3){
+border-top:5px solid #22c55e;
+}
+
+.card p{
+font-size:20px;
+font-weight:bold;
+}
+
+.warning{
+color:red;
+font-weight:bold;
+}
+
+.form{
+margin:20px auto;
+display:flex;
+gap:10px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.form input,
+.form select{
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+background:#2563eb;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+table{
+width:100%;
+background:white;
+border-collapse:collapse;
+margin-top:30px;
+}
+
+th,td{
+padding:12px;
+border-bottom:1px solid #ddd;
+text-align:center;
+}
+
+.register-container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.register-box{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.register-box input{
+display:block;
+margin:10px 0;
+padding:10px;
+width:250px;
+}
+
+.chart-container{
+width:250px;
+margin:30px auto;
+}
